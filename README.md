@@ -1,1 +1,3 @@
 # Representation-Theory-of-the-Multiplicative-Group-of-Finite-Nearfield
+
+his work examines the representation theory of the multiplicative group of finite nearfields, focusing on the group Gq,n. We explore foundational definitions and theorems in finite group representations, properties of nearfields, and details of the character tables of Gq,n. The results include decomposition of group representations through Cayley, Schur, and Maschke theorems, analysis of finite nearfields’ properties, and construction of character tables using computational tools like Magma. This study deepens the understanding of multiplicative groups of finite nearfields and enhances the broader theory of group representations.
